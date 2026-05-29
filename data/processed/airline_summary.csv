@@ -1,0 +1,498 @@
+airline_name,review_count,avg_overall_rating,recommended_pct,avg_seat_comfort,avg_cabin_staff,avg_value_for_money,is_focus_airline
+AB Aviation,3,3.67,33.33,2.67,2.67,2.33,False
+ANA All Nippon Airways,100,3.75,78.0,4.28,4.6,4.11,True
+ASKY Airlines,23,2.36,13.04,2.14,1.86,1.57,False
+ATA Airlines,2,1.5,0.0,1.0,1.5,2.0,False
+Adria Airways,91,4.8,47.25,3.39,3.43,2.94,False
+Aegean Airlines,100,3.02,34.0,2.81,3.23,2.49,True
+Aer Lingus,100,2.18,13.0,2.26,2.5,1.9,True
+Aero VIP,3,8.67,100.0,4.0,3.67,3.67,False
+AeroItalia,1,2.0,0.0,1.0,3.0,1.0,False
+Aerocaribbean,3,3.33,33.33,,,4.0,False
+Aeroflot Russian Airlines,100,2.75,35.0,3.06,3.18,2.62,False
+Aerolineas Argentinas,100,4.04,44.0,2.85,3.01,2.64,False
+Aeromar,9,2.56,11.11,2.5,2.38,1.56,False
+Aeromexico,100,1.52,4.0,1.98,1.89,1.37,True
+Aerosur,11,4.5,18.18,2.0,3.33,2.0,False
+Africa World Airlines,9,1.67,22.22,2.0,2.78,1.78,False
+Afriqiyah Airways,29,4.89,41.38,,,3.12,False
+Aigle Azur,14,3.54,28.57,2.62,2.38,2.18,False
+Air Algerie,48,3.75,25.0,2.25,2.45,2.5,False
+Air Antilles,4,1.0,25.0,2.33,2.33,2.0,False
+Air Arabia,100,1.82,15.0,2.09,2.11,1.72,False
+Air Astana,100,3.63,72.0,4.09,4.25,3.61,False
+Air Austral,47,5.08,44.68,2.65,2.88,2.82,False
+Air Bagan,16,5.87,50.0,4.0,4.5,3.78,False
+Air Berlin,100,3.04,28.0,2.63,2.81,2.5,False
+Air Botswana,23,3.94,30.43,2.11,1.89,1.73,False
+Air Burkina,2,5.5,50.0,3.5,4.0,3.5,False
+Air Busan,20,4.1,85.0,4.09,4.45,4.1,False
+Air Cairo,14,3.21,21.43,2.27,2.55,2.64,False
+Air Canada,100,1.68,9.0,1.91,2.17,1.58,True
+Air Canada rouge,100,2.29,16.0,1.95,2.45,1.95,False
+Air Caraibes,24,4.1,33.33,1.93,2.07,2.1,False
+Air China,100,3.61,31.0,2.6,2.89,2.69,True
+Air Corsica,10,4.0,60.0,3.29,3.86,3.3,False
+Air Costa,1,8.0,100.0,5.0,4.0,5.0,False
+Air Cote d'Ivoire,1,1.0,0.0,2.0,1.0,1.0,False
+Air Djibouti,2,6.5,100.0,4.0,4.0,3.0,False
+Air Dolomiti,78,4.78,55.13,3.1,3.45,3.06,False
+Air Europa,100,1.94,15.0,2.38,2.26,1.81,False
+Air France,100,3.44,42.0,2.95,3.26,2.81,True
+Air Greenland,16,3.55,18.75,1.86,2.43,1.78,False
+Air Iceland Connect,3,1.33,66.67,4.0,4.0,3.33,False
+Air India,100,2.61,18.0,2.08,2.52,2.03,True
+Air India Express,78,3.08,24.36,2.1,2.51,2.34,False
+Air Italy,31,3.26,45.16,2.97,3.14,2.84,False
+Air Juan,23,1.35,4.35,2.18,1.7,1.17,False
+Air KBZ,9,6.44,100.0,3.67,3.89,4.33,False
+Air Koryo,54,5.69,64.81,3.62,3.76,3.62,False
+Air Labrador,1,2.0,100.0,3.0,4.0,4.0,False
+Air Macau,25,3.87,20.0,2.64,2.82,2.36,False
+Air Madagascar,28,2.86,21.43,2.53,2.81,2.05,False
+Air Malawi,2,3.5,50.0,,,,False
+Air Malta,100,2.77,23.0,2.42,2.35,2.15,False
+Air Mauritius,100,4.55,47.0,2.63,3.28,2.74,False
+Air Mediterranee,5,4.25,40.0,2.67,3.33,2.5,False
+Air Memphis,20,2.79,10.0,,,1.8,False
+Air Moldova,43,3.68,37.21,2.38,2.85,2.69,False
+Air Namibia,83,4.49,55.42,3.44,3.62,3.13,False
+Air New Zealand,100,2.51,23.0,2.56,2.73,1.91,True
+Air Niugini,52,4.07,32.69,2.46,2.75,2.1,False
+Air North Yukon's Airline,4,5.0,75.0,4.0,4.67,3.25,False
+Air Nostrum,44,4.4,52.27,3.54,3.33,3.29,False
+Air Panama,14,3.29,42.86,2.14,2.57,2.43,False
+Air Pegasus,4,4.0,50.0,3.33,3.0,2.75,False
+Air Rarotonga,2,1.0,100.0,5.0,5.0,4.5,False
+Air Serbia,100,2.02,13.0,2.31,2.62,1.71,False
+Air Seychelles,74,3.48,40.54,2.68,2.61,2.43,False
+Air Tahiti Nui,100,3.36,30.0,2.43,3.02,2.4,False
+Air Tanzania,20,2.1,15.0,2.28,2.44,1.55,False
+Air Transat,100,2.19,21.0,2.38,2.74,2.02,False
+Air Zimbabwe,24,2.44,12.5,3.2,4.2,2.17,False
+AirAsia,100,2.1,16.0,2.04,2.44,1.97,False
+AirAsia India,100,2.83,34.0,2.8,3.18,2.41,False
+AirAsia Philippines,75,2.36,18.67,2.32,2.78,2.12,False
+AirAsia X,100,4.01,51.0,2.83,3.3,3.13,False
+AirAsia Zest,31,4.3,45.16,3.18,2.88,3.26,False
+AirSWIFT,4,2.5,50.0,2.25,2.75,2.75,False
+Aircalin,42,4.97,47.62,3.44,3.88,3.44,False
+Airlink,50,3.5,58.0,3.42,3.82,3.06,False
+Airnorth,26,4.77,61.54,2.55,2.7,2.4,False
+Akasa Air,51,2.75,45.1,3.3,3.21,3.0,False
+Alaska Airlines,100,1.96,21.0,2.27,2.67,2.08,True
+Alitalia,100,2.77,25.0,2.37,2.23,2.09,False
+Allegiant Air,100,1.43,10.0,1.6,2.02,1.73,False
+Alliance Air,30,1.77,13.33,2.21,1.96,1.83,False
+Alliance Airlines,5,2.2,20.0,1.2,2.2,1.6,False
+Amaszonas,16,3.5,31.25,2.6,2.53,2.31,False
+American Airlines,100,1.71,8.0,2.0,2.18,1.49,True
+American Eagle,100,2.98,27.0,2.4,2.75,2.19,False
+AnadoluJet,22,4.36,40.91,2.3,3.0,2.59,False
+Andes Líneas Aéreas,4,1.0,0.0,1.0,1.0,1.0,False
+Ariana Afghan Airlines,1,6.0,100.0,3.0,4.0,5.0,False
+Arik Air,54,3.11,22.22,2.12,2.03,1.92,False
+Arkefly,40,4.06,37.5,0.5,0.79,1.82,False
+Armenia Air Company,2,1.0,0.0,,,1.0,False
+Asiana Airlines,100,4.38,69.0,3.72,4.13,3.83,True
+Atlantic Airways,10,5.11,90.0,4.43,4.86,3.89,False
+Auric Air,1,1.0,100.0,3.0,5.0,5.0,False
+Aurigny Air,62,3.84,46.77,2.94,3.41,3.0,False
+Austrian Airlines,100,2.54,21.0,2.26,2.84,1.97,True
+Avelo Airlines,95,2.0,24.21,2.44,2.66,2.21,False
+Avianca,100,1.53,2.0,1.42,1.68,1.25,True
+Avior Airlines,9,3.17,22.22,3.0,2.5,2.8,False
+Azerbaijan Airlines,68,4.65,58.82,4.22,4.12,3.96,False
+Azur Air Germany,2,1.0,0.0,1.0,1.5,1.0,False
+BA CityFlyer,72,5.13,86.11,4.44,4.37,3.97,False
+Badr Airlines,1,8.0,100.0,3.0,5.0,4.0,False
+Bahamasair,57,2.31,17.54,2.15,1.95,1.47,False
+Bamboo Airways,37,3.54,43.24,3.63,3.9,2.92,False
+Bangkok Airways,100,4.45,72.0,3.67,4.11,3.64,False
+Bassaka Air,9,2.67,77.78,4.22,4.44,4.33,False
+Batik Air,100,3.63,41.0,2.98,2.91,2.73,False
+Beijing Capital Airlines,5,4.4,60.0,4.25,5.0,3.8,False
+Belavia,45,4.67,53.33,2.93,3.28,3.15,False
+Berjaya Air,12,5.89,66.67,3.25,3.25,3.78,False
+Bhutan Airlines,6,1.67,66.67,3.8,4.0,3.67,False
+Binter Canarias,14,3.42,64.29,3.88,4.25,3.58,False
+Blue Air,100,1.98,20.0,2.19,2.41,1.87,False
+Blue Islands,48,3.14,58.33,2.62,3.23,2.83,False
+Blue Panorama Airlines,35,1.63,11.43,1.79,2.03,1.65,False
+Blue1,27,4.85,37.04,2.5,2.5,3.2,False
+Bluebird Airways,7,1.0,0.0,1.0,1.67,1.29,False
+BoraJet,1,1.0,0.0,3.0,3.0,1.0,False
+Boutique Air,38,1.29,18.42,2.4,2.18,2.0,False
+Breeze Airways,100,2.0,27.0,2.59,2.99,2.28,False
+British Airways,100,2.4,14.0,2.45,2.77,1.81,True
+Brussels Airlines,100,2.66,23.0,2.2,2.55,1.89,False
+Buddha Air,14,4.14,35.71,2.42,3.17,2.21,False
+Bulgaria Air,100,5.18,55.0,2.18,2.42,2.54,False
+Buta Airways,9,2.56,33.33,3.38,2.62,2.44,False
+CSA Czech Airlines,100,2.8,17.0,2.19,2.32,2.01,False
+Camair-Co,2,1.0,0.0,1.5,2.0,2.0,False
+Cambodia Airways,2,4.0,50.0,3.0,4.0,2.5,False
+Cambodia Bayon Airlines,1,3.0,0.0,3.0,4.0,4.0,False
+Canadian North,7,6.43,28.57,4.0,3.67,3.33,False
+Canaryfly,6,5.0,50.0,3.2,4.0,3.67,False
+Cape Air,41,2.31,19.51,1.33,1.44,1.51,False
+Caribbean Airlines,100,3.64,43.0,2.88,3.17,2.54,False
+Carpatair,10,4.17,10.0,,,4.0,False
+Cathay Dragon,62,6.11,82.26,3.92,4.11,3.77,False
+Cathay Pacific Airways,100,4.01,37.0,3.08,3.08,2.57,True
+Cayman Airways,24,2.37,12.5,2.19,2.69,1.82,False
+Cebu Pacific,100,1.97,15.0,2.15,2.47,1.84,False
+CemAir,3,3.0,33.33,2.5,2.5,2.0,False
+Central Mountain Air,11,4.18,45.45,1.71,2.14,2.36,False
+China Airlines,100,4.65,58.0,3.5,3.62,3.41,False
+China Eastern Airlines,100,3.77,37.0,2.79,2.71,2.78,True
+China Southern Airlines,100,6.31,98.0,4.48,4.74,4.54,True
+China United Airlines,5,4.2,20.0,3.0,2.4,3.4,False
+Citilink,60,5.68,75.0,3.22,3.8,3.68,False
+CityJet,100,3.71,50.0,2.94,3.4,2.9,False
+Coastal Aviation,4,3.75,75.0,3.75,3.5,4.5,False
+Cobalt,18,5.22,61.11,3.94,4.12,3.61,False
+Comair,50,5.0,56.0,3.16,3.19,2.92,False
+Condor Airlines,100,2.03,12.0,1.91,2.31,1.77,False
+Conviasa,5,8.0,40.0,,,3.0,False
+Copa Airlines,100,2.05,12.0,2.09,2.31,1.65,False
+Corendon Airlines,47,3.0,25.53,2.53,2.47,2.51,False
+Corsair,48,4.25,35.42,2.71,3.29,3.0,False
+Croatia Airlines,90,5.0,61.11,3.08,3.32,3.07,False
+Cubana Airlines,100,3.66,26.0,2.51,2.45,2.31,False
+Cyprus Airways,11,2.73,27.27,2.29,2.86,1.91,False
+Delta Air Lines,100,1.67,24.0,2.46,2.72,2.08,True
+Dimonim Air,1,7.0,100.0,3.0,3.0,5.0,False
+Dniproavia,8,6.5,87.5,,,4.0,False
+Dragonair,100,5.71,72.0,3.53,3.79,3.66,False
+Druk Air,20,6.45,100.0,4.0,4.44,3.5,False
+Dynamic International Airways,1,1.0,0.0,2.0,2.0,1.0,False
+EVA Air,100,3.94,60.0,3.68,3.86,3.51,True
+EWA Air,1,1.0,0.0,3.0,1.0,1.0,False
+Eastern Airlines,3,1.0,0.0,1.5,1.5,1.33,False
+Eastern Airways,63,3.53,36.51,2.33,3.22,2.28,False
+Easyfly,7,5.43,42.86,3.0,3.14,3.43,False
+Edelweiss Air,100,3.78,51.0,3.08,3.74,3.25,False
+Egyptair,100,2.4,21.0,2.35,2.32,2.01,False
+El Al Israel Airlines,100,2.99,33.0,2.61,3.05,2.35,False
+Ellinair,14,4.93,71.43,3.64,4.36,3.86,False
+Emirates,100,3.23,41.0,2.97,2.93,2.56,True
+Eritrean Airlines,6,6.0,33.33,,,4.0,False
+Ernest Airlines,4,1.0,25.0,2.33,2.33,2.0,False
+Estonian Air,44,4.18,38.64,3.75,3.67,3.36,False
+Eswatini Air,1,9.0,100.0,4.0,5.0,4.0,False
+Ethiopian Airlines,100,3.26,33.0,2.9,3.05,2.48,False
+Etihad Airways,100,2.32,16.0,2.49,2.48,1.9,True
+Europe Airpost,1,9.0,100.0,4.0,4.0,5.0,False
+Eurowings,100,1.93,13.0,2.1,2.15,1.56,False
+Evelop Airlines,6,2.67,16.67,1.67,2.17,2.5,False
+FLYONE,16,1.06,0.0,1.79,1.77,1.31,False
+FMI Air,2,1.0,100.0,3.5,5.0,4.5,False
+Felix Airways,2,7.5,100.0,4.0,4.0,3.0,False
+Fiji Airways,100,3.46,44.0,3.13,3.56,2.76,False
+Finnair,100,2.59,20.0,2.7,2.89,2.02,True
+Firefly,76,4.82,59.21,3.03,3.73,3.48,False
+Flair Airlines,100,1.6,9.0,1.53,1.76,1.52,False
+Fly540.com,34,4.38,38.24,1.69,2.08,2.74,False
+FlyArystan,7,5.57,85.71,4.33,4.67,3.86,False
+FlySafair,100,2.4,36.0,2.59,2.91,2.54,False
+Flynas,54,2.12,20.37,1.94,2.08,1.81,False
+French Bee,82,2.46,26.83,2.48,2.6,2.2,False
+Frontier Airlines,100,1.23,2.0,1.22,1.45,1.17,False
+Garuda Indonesia,100,3.79,73.0,4.04,4.26,3.88,False
+Georgian Airways,55,2.5,16.36,2.12,2.09,1.63,False
+Germania Airline,19,4.79,52.63,2.72,3.28,3.26,False
+Germanwings,100,4.57,52.0,3.19,2.96,3.1,False
+Go First,100,1.74,8.0,1.58,1.66,1.32,False
+GoAir,100,1.42,8.0,1.74,1.96,1.37,False
+Golden Myanmar Airlines,3,6.0,100.0,4.0,5.0,4.67,False
+Grand Cru Airlines,1,1.0,100.0,5.0,5.0,5.0,False
+Greater Bay Airlines,4,3.0,25.0,2.25,1.75,2.0,False
+Gulf Air,100,3.57,38.0,3.24,2.93,2.59,False
+HOP!,13,5.23,61.54,3.17,4.42,3.08,False
+Hainan Airlines,100,4.28,87.0,4.47,4.79,4.54,False
+Hawaiian Airlines,100,2.53,17.0,2.49,2.67,1.93,False
+Henan Airlines,1,8.0,100.0,,,4.0,False
+Hi Fly,22,4.0,54.55,3.23,3.32,3.18,False
+HiSky,4,5.0,50.0,3.0,3.5,2.75,False
+Himalaya Airlines,1,1.0,0.0,,,1.0,False
+Hong Kong Airlines,100,4.81,58.0,3.35,3.55,3.48,False
+Horizon Air,25,5.17,44.0,2.57,3.57,3.35,False
+Hunnu Air,1,9.0,100.0,5.0,5.0,4.0,False
+ITA Airways,100,1.8,11.0,1.67,1.91,1.49,False
+Iberia,100,2.56,12.0,2.27,2.4,1.95,True
+Iberia Express,69,3.36,28.99,1.91,2.68,2.17,False
+Iberojet,1,1.0,0.0,1.0,1.0,1.0,False
+Icelandair,100,2.28,13.0,2.37,2.56,1.98,False
+Insel Air,76,2.56,21.05,1.67,1.85,1.74,False
+InterSky,8,4.62,37.5,3.75,4.5,4.0,False
+Intercaribbean Airways,8,2.12,12.5,2.5,2.83,1.38,False
+Interjet,100,1.28,2.0,1.73,1.73,1.25,False
+Iran Air,66,4.55,30.3,3.57,3.67,3.64,False
+Iraqi Airways,4,4.75,50.0,3.0,2.75,3.0,False
+Israir Airlines,24,2.56,12.5,1.86,2.14,2.0,False
+JC International Airlines,1,1.0,0.0,,,1.0,False
+Japan Airlines,100,3.71,63.0,3.89,4.25,3.73,True
+Jazeera Airways,52,2.47,11.54,1.6,1.9,1.78,False
+Jazz,5,8.0,80.0,3.2,4.6,3.8,False
+Jeju Air,22,3.77,36.36,2.14,2.86,2.32,False
+Jet Airways,100,2.18,12.0,2.02,2.29,1.83,False
+Jet2.com,100,2.76,54.0,3.14,3.65,3.27,False
+JetSmart,10,2.0,10.0,1.7,1.6,2.3,False
+Jetairfly,22,4.4,36.36,2.83,3.44,3.1,False
+Jetblue Airways,100,1.46,3.0,1.94,2.07,1.32,True
+Jetstar Airways,100,1.61,5.0,1.52,1.95,1.43,False
+Jetstar Asia,100,3.06,32.0,2.24,2.46,2.45,False
+Jetstar Japan,40,1.82,10.0,1.75,2.17,1.75,False
+Jetstar Pacific,100,2.59,20.0,2.05,2.35,2.06,False
+JetsuiteX,1,1.0,100.0,5.0,5.0,5.0,False
+Jin Air,20,4.7,70.0,3.24,4.29,3.9,False
+Joon,11,3.36,27.27,2.18,2.91,2.36,False
+Jordan Aviation,2,5.0,50.0,3.0,3.0,3.0,False
+KD Air,1,1.0,0.0,,,1.0,False
+KLM Royal Dutch Airlines,100,2.79,23.0,2.54,3.11,2.21,True
+Kam Air,28,2.71,0.0,2.0,3.0,2.0,False
+Kan Air,2,1.0,50.0,3.5,4.0,3.0,False
+Karthago Airlines,38,2.86,7.89,,,2.29,False
+Kenya Airways,100,2.79,23.0,2.61,2.9,2.11,False
+Korean Air,100,4.57,59.0,3.57,3.76,3.44,True
+Kulula,85,3.03,17.65,2.0,2.5,2.13,False
+Kuwait Airways,100,2.83,32.0,2.8,2.68,2.49,False
+LAN Airlines,100,4.28,56.0,3.21,3.58,3.21,False
+LAN Colombia,8,4.12,62.5,3.8,4.0,3.88,False
+LAN Peru,42,2.94,4.76,3.2,3.6,2.5,False
+LATAM Airlines,100,2.2,17.0,2.34,2.39,1.83,True
+LC Perú,14,3.57,35.71,2.67,3.25,2.43,False
+LIAT,100,2.97,21.0,2.37,2.06,1.67,False
+LOT Polish Airlines,100,1.9,21.0,2.48,2.56,2.01,False
+La Compagnie,45,4.36,57.78,3.7,3.67,3.62,False
+Lao Airlines,72,5.74,90.28,3.62,4.06,3.55,False
+Laudamotion,35,2.26,17.14,2.31,2.23,2.46,False
+Level,74,1.91,20.27,2.38,2.35,2.09,False
+Libyan Airlines,16,3.92,25.0,3.5,3.5,2.5,False
+Lion Air,100,2.24,15.0,1.9,2.12,1.86,False
+Loch Lomond Seaplanes,2,3.0,50.0,5.0,5.0,5.0,False
+Loganair,32,2.34,50.0,3.58,4.04,2.66,False
+Lubeck Air,2,1.0,100.0,5.0,5.0,5.0,False
+Lucky Air,7,3.43,14.29,4.0,3.0,1.75,False
+Lufthansa,100,2.77,15.0,2.31,2.62,1.93,True
+Luxair,86,5.04,33.72,3.1,3.19,2.91,False
+Lynx Air,100,1.71,7.0,1.81,1.95,1.59,False
+MAYAir,1,1.0,0.0,3.0,4.0,4.0,False
+MEGA Maldives Airlines,1,4.0,0.0,1.0,4.0,1.0,False
+Mack Air,1,9.0,100.0,4.0,3.0,5.0,False
+Madagasikara Airways,2,1.0,100.0,3.5,5.0,5.0,False
+Mahan Air,30,6.03,80.0,4.12,4.06,4.0,False
+Malawian Airlines,12,3.83,33.33,2.42,3.25,2.42,False
+Malaysia Airlines,100,3.02,33.0,2.84,3.2,2.37,True
+Maldivian,4,5.25,50.0,3.25,3.75,2.75,False
+Malindo Air,100,1.82,10.0,1.97,1.99,1.65,False
+Mandarin Airlines,4,7.5,100.0,4.0,4.5,4.5,False
+Mann Yadanarpon Airlines,2,8.0,100.0,3.5,4.0,2.5,False
+Manta Air,1,9.0,100.0,5.0,5.0,3.0,False
+Martinair,22,3.47,9.09,,,1.75,False
+Mauritania Airlines,2,3.0,0.0,2.0,1.0,2.5,False
+Maya Island Air,2,1.0,0.0,1.5,1.0,1.0,False
+Meridiana,100,4.08,40.0,2.65,2.9,2.58,False
+Mihin Lanka,6,4.83,33.33,2.67,2.67,3.5,False
+Mokulele Airlines,13,2.6,7.69,2.7,2.4,1.69,False
+Moldavian Airlines,5,8.25,20.0,,,4.0,False
+Monarch Airlines,100,4.13,61.0,3.1,3.7,3.37,False
+Montenegro Airlines,19,4.65,36.84,3.0,2.43,3.18,False
+Motor Sich Airlines,3,3.33,66.67,2.67,3.67,4.0,False
+Myanmar Airways,27,7.1,70.37,3.0,3.6,3.48,False
+Myanmar National Airlines,11,4.18,90.91,4.27,4.55,3.82,False
+NAM Air,13,4.15,46.15,2.08,2.54,2.54,False
+NIKI,42,4.56,78.57,2.88,3.31,3.43,False
+Nature Air,16,1.56,12.5,3.0,2.86,1.44,False
+Nauru Airlines,2,9.0,100.0,4.5,5.0,4.0,False
+Nepal Airlines,33,5.61,69.7,3.36,3.73,3.52,False
+NextJet,1,3.0,0.0,1.0,2.0,1.0,False
+Nile Air,1,8.0,100.0,3.0,4.0,5.0,False
+Nok Air,100,3.45,44.0,2.94,3.27,2.9,False
+NokScoot,2,4.5,50.0,2.0,2.0,3.0,False
+NordStar,1,7.0,100.0,3.0,3.0,5.0,False
+Nordavia,4,3.0,50.0,2.5,3.5,1.67,False
+Nordic Regional Airlines,1,6.0,100.0,3.0,3.0,3.0,False
+Nordica,3,3.0,66.67,3.33,4.0,3.0,False
+Nordwind Airlines,2,4.0,100.0,4.0,3.5,4.5,False
+Norse Atlantic Airways,57,2.14,28.07,2.96,3.25,2.54,False
+Norwegian,100,2.43,32.0,2.7,2.85,2.38,False
+Nouvelair,17,2.24,23.53,1.69,1.81,2.0,False
+Novair,1,7.0,100.0,,,1.0,False
+Novoair,2,4.0,50.0,3.0,3.5,3.0,False
+Okay Airways,4,6.25,75.0,3.0,1.67,4.25,False
+Olympic Air,93,4.85,70.97,3.35,3.87,3.37,False
+Oman Air,100,2.89,35.0,3.4,3.33,2.45,False
+Omni Air International,11,2.91,27.27,2.73,2.91,2.36,False
+Onur Air,100,4.19,37.0,1.98,2.12,2.84,False
+Openskies,65,4.5,46.15,1.56,1.93,2.22,False
+PAL Express,9,4.0,22.22,2.22,2.56,2.78,False
+PAWA Dominicana,2,4.5,50.0,3.0,5.0,2.5,False
+PLAY,100,4.4,53.0,3.1,3.66,3.18,False
+Pacific Airlines,13,3.0,23.08,2.38,2.38,2.08,False
+Pan Pacific Airlines,1,1.0,0.0,1.0,1.0,1.0,False
+Passion Air,3,3.0,33.33,2.0,3.0,2.67,False
+Peach Aviation,60,2.77,36.67,2.63,3.1,2.82,False
+Pegasus Airlines,100,1.82,14.0,1.87,2.26,1.91,False
+PenAir,3,3.33,33.33,2.67,2.67,1.67,False
+Peruvian Airlines,43,1.74,4.65,1.6,1.8,1.51,False
+Petroleum Air Services,3,3.33,66.67,3.0,2.5,4.0,False
+Philippine Airlines,100,2.65,13.0,2.38,3.06,2.08,False
+Phuket Air,40,2.34,20.0,,,,False
+Pobeda Airlines,38,2.13,10.53,1.74,2.03,2.03,False
+Porter Airlines,100,2.1,25.0,2.63,3.1,2.2,False
+Primera Air,7,2.57,28.57,3.5,2.75,2.71,False
+Privilege Style,13,3.85,46.15,2.54,3.38,3.23,False
+Qantas Airways,100,2.54,19.0,2.37,2.54,1.87,True
+QantasLink,100,6.02,80.0,2.75,3.08,2.9,False
+Qatar Airways,100,4.0,64.0,3.51,4.13,3.51,True
+Qazaq Air,2,9.0,100.0,3.5,5.0,5.0,False
+Ravn Alaska,18,3.0,33.33,2.33,2.89,2.33,False
+Red Wings Airlines,4,2.75,25.0,2.67,3.33,1.75,False
+Regent Airways,22,4.18,40.91,2.83,2.72,3.27,False
+Regional Express,87,3.56,48.28,3.59,4.14,3.59,False
+Rex Airlines,51,2.78,76.47,4.25,4.65,3.98,False
+Rhein-Neckar Air,1,1.0,100.0,4.0,5.0,5.0,False
+Rossiya Airlines,44,5.41,59.09,2.97,3.42,3.5,False
+Royal Air Maroc,100,3.14,41.0,3.13,3.27,2.71,False
+Royal Brunei Airlines,100,5.52,69.0,3.81,3.95,3.85,False
+Royal Jordanian Airlines,100,2.17,12.0,2.33,2.22,1.69,False
+Rwandair,91,4.34,42.86,2.96,3.18,2.65,False
+Ryanair,100,2.79,33.0,2.03,2.57,2.43,True
+S7 Siberia Airlines,66,4.94,71.21,3.38,3.47,3.59,False
+SA Express,45,3.0,37.78,1.5,1.73,1.69,False
+SATA Air Azores,100,2.72,27.0,2.49,2.71,2.33,False
+SATENA,2,5.0,50.0,2.5,2.5,3.0,False
+SCAT Airlines,4,7.0,75.0,3.0,3.5,4.75,False
+SVG Air,1,6.0,100.0,3.0,4.0,3.0,False
+Safarilink,2,8.0,100.0,3.5,2.0,2.5,False
+Safi Airways,10,4.62,30.0,1.0,1.5,1.6,False
+Salam Air,12,1.75,8.33,1.44,1.56,1.58,False
+Sansa Airlines,4,3.0,50.0,3.5,5.0,2.5,False
+Saudi Arabian Airlines,100,2.89,26.0,2.78,2.87,2.1,False
+Scoot,100,2.17,16.0,2.15,2.33,1.83,False
+Seaborne Airlines,15,1.8,6.67,1.5,2.33,1.33,False
+SereneAir,12,3.83,50.0,2.9,3.5,2.5,False
+Shaheen Air,12,6.92,75.0,3.64,4.27,4.18,False
+Shandong Airlines,24,4.4,37.5,3.0,3.36,2.75,False
+Shanghai Airlines,72,4.72,45.83,2.78,3.04,2.94,False
+Shenzhen Airlines,42,4.26,30.95,2.79,3.12,2.9,False
+Sichuan Airlines,49,4.61,44.9,3.09,3.17,3.19,False
+SilkAir,100,5.2,50.0,2.92,3.37,2.92,False
+Silver Airways,100,1.29,8.0,1.54,1.7,1.4,False
+Singapore Airlines,100,4.21,57.0,3.53,3.98,3.26,True
+Sky Airline,49,3.38,30.61,2.33,2.67,2.32,False
+Sky Express Airlines,78,2.47,26.92,2.5,2.79,2.14,False
+SkyUp Airlines,3,3.0,33.33,1.67,2.33,2.33,False
+SkyWest Airlines,38,5.92,47.37,3.0,3.25,2.65,False
+SkyWork Airlines,2,4.5,50.0,2.5,3.0,2.0,False
+Skybus,3,3.0,0.0,3.0,1.0,2.0,False
+Skymark Airlines,17,5.64,76.47,4.0,4.56,4.29,False
+Skytrans Airlines,2,4.5,50.0,3.0,5.0,2.0,False
+SmartLynx Airlines,13,3.38,23.08,1.92,3.0,2.08,False
+SmartWings,92,3.49,30.43,2.22,2.48,2.34,False
+Smartavia,3,1.33,0.0,1.0,1.33,1.67,False
+Sol Líneas Aéreas,1,1.0,0.0,,,1.0,False
+Solomon Airlines,10,5.3,70.0,3.78,4.0,3.1,False
+Somon Air,3,4.0,66.67,3.33,3.0,3.0,False
+South African Airways,100,3.96,43.0,2.8,3.13,2.57,False
+Southwest Airlines,100,2.21,29.0,2.2,2.77,2.18,True
+SpiceJet,100,1.84,19.0,2.05,2.35,1.84,False
+Spirit Airlines,100,1.26,6.0,1.52,1.83,1.42,False
+SriLankan Airlines,100,2.67,24.0,2.52,2.87,2.12,False
+Sriwijaya Air,55,3.7,41.82,2.98,3.17,2.85,False
+StarFlyer,6,2.6,50.0,4.67,5.0,5.0,False
+Sudan Airways,1,1.0,0.0,,,,False
+Sun Country Airlines,100,1.56,13.0,2.01,2.23,1.72,False
+Sun-Air,2,1.0,100.0,4.5,5.0,5.0,False
+Sunwing Airlines,100,2.05,12.0,1.83,2.42,1.72,False
+Suparna Airlines,1,5.0,100.0,4.0,4.0,3.0,False
+Super Air Jet,7,2.43,14.29,2.0,3.25,2.0,False
+Surinam Airways,23,3.84,34.78,2.57,2.71,2.78,False
+Swoop,100,1.42,10.0,1.82,2.01,1.62,False
+SyrianAir,23,3.0,4.35,,,1.75,False
+T'Way Air,15,2.47,33.33,2.5,3.33,2.6,False
+TAAG Angola Airlines,62,3.9,35.48,2.6,2.33,2.79,False
+TACA Regional,3,3.0,66.67,,,2.0,False
+TAG Airlines,13,2.69,30.77,2.27,2.55,2.0,False
+TAM Airlines,100,4.36,44.0,2.9,2.94,2.86,False
+TAME,37,2.12,8.11,1.5,1.86,1.23,False
+TAP Portugal,100,2.15,22.0,2.55,2.64,2.12,True
+TAR Aerolineas,9,2.78,33.33,3.2,3.6,2.44,False
+TUI Airways,73,3.64,49.32,2.9,3.46,3.05,False
+TUIfly,65,4.03,33.85,2.51,3.03,3.0,False
+TUIfly Nordic,1,5.0,0.0,1.0,4.0,1.0,False
+TUS Airways,2,5.0,100.0,4.5,5.0,5.0,False
+Tailwind Airlines,3,4.67,33.33,2.67,2.33,3.0,False
+Tame Línea Aérea Del Ecuador,12,1.92,8.33,1.8,2.2,1.5,False
+Thai AirAsia,99,3.86,56.57,2.9,3.48,3.24,False
+Thai Airways,100,4.0,43.0,3.05,3.32,2.78,True
+Thai Lion Air,100,1.76,17.0,1.96,2.04,1.61,False
+Thai Smile Airways,100,4.08,70.0,3.93,4.22,3.82,False
+Thomas Cook Airlines,100,3.09,37.0,2.3,2.98,2.58,False
+Thomas Cook Airlines Scandinavia,9,4.89,55.56,3.0,3.0,2.67,False
+Thomson Airways,100,4.46,58.0,2.78,3.4,3.16,False
+Tianjin Airlines,15,6.53,73.33,3.23,4.0,3.87,False
+Tibet Airlines,1,8.0,100.0,4.0,4.0,4.0,False
+Tigerair,100,4.41,55.0,2.68,3.01,2.94,False
+Tigerair Australia,100,1.58,8.0,1.55,1.82,1.62,False
+Tigerair Taiwan,8,3.38,25.0,2.57,3.0,2.38,False
+Titan Airways,30,3.07,70.0,3.67,4.07,3.7,False
+TransAsia Airways,7,8.0,71.43,,,4.0,False
+TransNusa,1,5.0,0.0,1.0,2.0,3.0,False
+Transaero Airlines,55,4.77,43.64,2.87,2.79,3.04,False
+Transavia,100,2.3,18.0,2.05,2.45,1.91,False
+Trigana Air,2,7.5,100.0,3.5,3.5,3.5,False
+Tropic Air Belize,5,5.4,40.0,2.6,3.0,2.8,False
+Tunisair,80,4.19,33.75,2.87,2.66,2.78,False
+Turkish Airlines,100,2.11,18.0,2.42,2.5,2.08,True
+Turkmenistan Airlines,40,4.19,37.5,2.67,2.43,2.72,False
+UP by El Al,4,4.0,25.0,2.0,2.25,2.5,False
+US Airways,100,2.13,13.0,2.2,2.21,1.85,False
+US-Bangla Airlines,6,4.0,66.67,3.17,3.5,3.5,False
+Uganda Airlines,5,3.8,60.0,4.0,4.0,3.2,False
+Ultra Air,3,3.33,66.67,3.67,3.0,3.67,False
+United Airlines,100,2.05,13.0,2.11,2.44,1.64,True
+Ural Airlines,19,3.53,42.11,2.87,3.53,2.76,False
+Utair Aviation,10,6.0,60.0,2.2,1.8,2.8,False
+Uzbekistan Airways,72,4.27,36.11,2.88,2.65,3.05,False
+V Air,7,3.57,42.86,2.71,3.43,3.0,False
+VLM Airlines,46,4.62,19.57,4.0,4.8,3.73,False
+Vanilla Air,13,3.46,46.15,2.5,3.33,3.15,False
+ViaAir,11,1.73,18.18,1.6,1.8,1.36,False
+Vietnam Airlines,100,4.09,46.0,3.17,3.31,2.97,False
+Virgin America,100,3.46,40.0,3.17,2.98,2.84,False
+Virgin Australia,100,4.3,46.0,2.59,3.31,2.35,True
+Vistara,100,3.65,67.0,3.78,4.02,3.47,False
+Viva Air,70,1.2,1.43,1.36,1.48,1.19,False
+VivaAerobús,100,1.54,11.0,1.59,1.81,1.61,False
+VivaColombia,48,1.23,8.33,1.58,1.44,1.5,False
+Volaris,100,1.27,5.0,1.44,1.68,1.32,False
+Volotea,100,4.12,64.0,3.65,3.86,3.53,False
+Voyage Air,1,1.0,0.0,,,1.0,False
+Vueling Airlines,100,1.64,8.0,2.06,2.2,1.55,True
+WOW air,100,2.28,22.0,1.97,2.41,2.0,False
+Wamos Air,15,3.07,33.33,1.87,2.47,2.4,False
+Wideroe,23,2.53,17.39,2.35,2.65,1.78,False
+Winair,7,1.86,14.29,2.2,2.0,1.14,False
+Wingo,22,1.91,9.09,1.71,1.82,1.45,False
+Wings Air,21,2.9,28.57,2.5,2.3,2.05,False
+Wizz Air,100,1.86,16.0,1.81,2.07,1.77,True
+World2Fly,3,1.0,0.0,2.0,2.0,1.67,False
+XL Airways France,78,4.03,48.72,2.12,3.14,3.08,False
+Xiamen Airlines,100,4.53,46.0,3.27,3.39,3.1,False
+Yakutia Airlines,4,5.75,75.0,3.0,3.0,3.5,False
+Yangon Airways,4,6.25,100.0,4.5,3.5,4.25,False
+Yemenia,24,4.4,37.5,,,4.0,False
+Yeti Airlines,5,4.4,40.0,2.6,2.8,3.0,False
+ZIPAIR,50,2.46,30.0,2.85,3.15,2.46,False
+Zambia Airways,1,7.0,100.0,2.0,4.0,5.0,False
+airBaltic,100,2.66,24.0,2.57,2.39,2.04,False
+bmi Regional,58,2.83,41.38,3.22,3.53,2.62,False
+easyJet,100,1.83,18.0,2.06,2.3,1.97,True
+euroAtlantic Airways,16,2.06,12.5,1.38,1.88,1.44,False
+fastjet,33,2.88,30.3,3.0,2.93,2.27,False
+flyadeal,19,1.89,5.26,1.6,1.67,1.74,False
+flybe,4,1.25,50.0,3.33,4.33,3.25,False
+flydubai,100,1.65,8.0,1.71,1.87,1.43,False

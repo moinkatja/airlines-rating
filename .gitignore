@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local Jupyter/IPython config (created when running notebooks locally)
+.jupyter/
+.ipython/
+.local/
+
+# Duplicate spreadsheet exports
+*.xlsx
+*.numbers
+
+# Raw review export (~20 MB) — not redistributed; see data/README.md
+data/raw/Airline_review.csv
