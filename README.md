@@ -103,4 +103,4 @@ If you only want to explore the dashboard, use the included processed CSVs — n
 
 ## License
 
-This project is for portfolio and educational use. See [LICENSE](LICENSE).
+Data and notebooks are provided for portfolio and learning use.
